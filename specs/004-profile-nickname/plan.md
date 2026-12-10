@@ -7,12 +7,13 @@
 identifier as `004-profile-nickname`; this is not the physical branch name.
 
 **GitHub Milestone**: [004 Profile nickname](https://github.com/dmd0822/member-profile-demo/milestone/4).
-The milestone links the specification and plan. Task issues are created or
-reused in the later tasks phase, not by this plan.
+The milestone links the specification and plan. The [task backlog](tasks.md)
+records the delivery sequence and corresponding issue links.
 
-**Status**: Proposed design. Dave Davis (@dave-microsoft), acting as product
-owner and tech lead, approved the spec for planning on 2026-11-20. Design,
-security and privacy reviews remain open. This plan does not authorize
+**Status**: Approved for task breakdown by Dave Davis on 2026-12-10. Dave
+Davis (@dave-microsoft), acting as product owner and tech lead, approved the
+spec for planning on 2026-11-20. The specific design decisions, security and
+privacy reviews listed below remain open. Plan approval does not authorize
 implementation, infrastructure changes or deployment.
 
 ## Summary
@@ -125,9 +126,8 @@ specs/004-profile-nickname/
   contracts/profile-nickname.md
   quickstart.md
   checklists/requirements.md
+  tasks.md
 ```
-
-`tasks.md` and corresponding issue links belong to the subsequent tasks phase.
 
 ### Proposed source and tests
 
